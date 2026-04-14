@@ -7,6 +7,7 @@ public class BiuroUbezpieczen {
         this.nazwa = nazwa;
         this.polisy = new ArrayList<>();
     }
+
     public void dodajPolise(Polisa polisa) {
         this.polisy.add(polisa);
     }
